@@ -1,0 +1,58 @@
+[ {
+  "genre" : "Acción",
+  "macro_genre" : ""
+}, {
+  "genre" : "Animación",
+  "macro_genre" : ""
+}, {
+  "genre" : "Aventura",
+  "macro_genre" : ""
+}, {
+  "genre" : "Bélica",
+  "macro_genre" : ""
+}, {
+  "genre" : "Ciencia ficción",
+  "macro_genre" : ""
+}, {
+  "genre" : "Comedia",
+  "macro_genre" : ""
+}, {
+  "genre" : "Crimen",
+  "macro_genre" : ""
+}, {
+  "genre" : "Documental",
+  "macro_genre" : ""
+}, {
+  "genre" : "Drama",
+  "macro_genre" : ""
+}, {
+  "genre" : "Familia",
+  "macro_genre" : ""
+}, {
+  "genre" : "Fantasía",
+  "macro_genre" : ""
+}, {
+  "genre" : "Historia",
+  "macro_genre" : ""
+}, {
+  "genre" : "Misterio",
+  "macro_genre" : ""
+}, {
+  "genre" : "Música",
+  "macro_genre" : ""
+}, {
+  "genre" : "Película de TV",
+  "macro_genre" : ""
+}, {
+  "genre" : "Romance",
+  "macro_genre" : ""
+}, {
+  "genre" : "Suspense",
+  "macro_genre" : ""
+}, {
+  "genre" : "Terror",
+  "macro_genre" : ""
+}, {
+  "genre" : "Western",
+  "macro_genre" : ""
+} ]
